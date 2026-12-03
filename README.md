@@ -2,6 +2,7 @@
 
 TurfEase is a PHP-based online turf booking system designed for booking sports courts and managing turf reservations. This project was created as a BCA-level web application to simulate a real-world sports venue booking platform.
 
+
 ## Overview
 
 The application allows users to:
